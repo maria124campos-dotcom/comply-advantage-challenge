@@ -1,0 +1,43 @@
+{
+  "run": {
+    "command": "nx run-many --target=test",
+    "startTime": "2026-06-05T11:41:37.061Z",
+    "endTime": "2026-06-05T11:41:42.923Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "shared:test",
+      "target": "test",
+      "projectName": "shared",
+      "hash": "11779913120755728501",
+      "startTime": "2026-06-05T11:41:37.080Z",
+      "endTime": "2026-06-05T11:41:42.582Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "cases:test",
+      "target": "test",
+      "projectName": "cases",
+      "hash": "5866666888627121760",
+      "startTime": "2026-06-05T11:41:37.080Z",
+      "endTime": "2026-06-05T11:41:42.899Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "comply-advantage-app:test",
+      "target": "test",
+      "projectName": "comply-advantage-app",
+      "hash": "10694305773692960995",
+      "startTime": "2026-06-05T11:41:37.080Z",
+      "endTime": "2026-06-05T11:41:42.922Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    }
+  ]
+}

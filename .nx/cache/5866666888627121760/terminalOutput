@@ -1,0 +1,106 @@
+[2m$ vitest --config='../../vitest.config.js' --watch=false[22m
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+[7m[1m[36m RUN [39m[22m[27m [36mv1.6.1[39m [90m/Users/mariacampos/comply-advantage-challenge/packages/cases[39m
+
+[90mstdout[2m | src/views/CaseListView/CaseListView.test.tsx[2m > [22m[2mCaseListView[2m > [22m[2mrenders a Cases heading[22m[39m
+cases []
+users []
+
+[90mstdout[2m | src/views/CaseListView/CaseListView.test.tsx[2m > [22m[2mCaseListView[2m > [22m[2mrenders a Cases loading message[22m[39m
+cases []
+users []
+
+[90mstdout[2m | src/views/CaseListView/CaseListView.test.tsx[2m > [22m[2mCaseListView[2m > [22m[2mrenders a Cases error message[22m[39m
+cases []
+users []
+
+[90mstdout[2m | src/views/CaseListView/CaseListView.test.tsx[2m > [22m[2mCaseListView[2m > [22m[2mrenders a table with cases[22m[39m
+cases [
+  {
+    identifier: [32m'1'[39m,
+    name: [32m'Case 1'[39m,
+    status: [32m'CASE_ON_HOLD'[39m,
+    assignee_id: [32m'user1'[39m
+  }
+]
+users [ { identifier: [32m'user1'[39m, name: [32m'User 1'[39m, active: [33mtrue[39m } ]
+
+[90mstdout[2m | src/views/CaseListView/CaseListView.test.tsx[2m > [22m[2mCaseListView[2m > [22m[2mclicks on a the name of a case to navigate to the details page[22m[39m
+cases [
+  {
+    identifier: [32m'123-245'[39m,
+    name: [32m'Case 1'[39m,
+    status: [32m'CASE_RESOLVED_RISK_DETECTED'[39m,
+    assignee_id: [32m'user1'[39m
+  }
+]
+users [ { identifier: [32m'user1'[39m, name: [32m'User 1'[39m, active: [33mtrue[39m } ]
+
+[90mstderr[2m | src/views/CaseListView/CaseListView.test.tsx[2m > [22m[2mCaseListView[2m > [22m[2mrenders a table with cases[22m[39m
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+[90mstdout[2m | src/views/CaseListView/CaseListView.test.tsx[2m > [22m[2mCaseListView[2m > [22m[2mfilters cases by assignee when checkbox is selected[22m[39m
+cases [
+  {
+    identifier: [32m'1'[39m,
+    name: [32m'Case 1'[39m,
+    status: [32m'CASE_IN_PROGRESS'[39m,
+    assignee_id: [32m'user1'[39m
+  },
+  {
+    identifier: [32m'2'[39m,
+    name: [32m'Case 2'[39m,
+    status: [32m'CASE_ON_HOLD'[39m,
+    assignee_id: [32m'user2'[39m
+  }
+]
+users [
+  { identifier: [32m'user1'[39m, name: [32m'User 1'[39m, active: [33mtrue[39m },
+  { identifier: [32m'user2'[39m, name: [32m'User 2'[39m, active: [33mtrue[39m }
+]
+cases [
+  {
+    identifier: [32m'1'[39m,
+    name: [32m'Case 1'[39m,
+    status: [32m'CASE_IN_PROGRESS'[39m,
+    assignee_id: [32m'user1'[39m
+  },
+  {
+    identifier: [32m'2'[39m,
+    name: [32m'Case 2'[39m,
+    status: [32m'CASE_ON_HOLD'[39m,
+    assignee_id: [32m'user2'[39m
+  }
+]
+users [
+  { identifier: [32m'user1'[39m, name: [32m'User 1'[39m, active: [33mtrue[39m },
+  { identifier: [32m'user2'[39m, name: [32m'User 2'[39m, active: [33mtrue[39m }
+]
+cases [
+  {
+    identifier: [32m'1'[39m,
+    name: [32m'Case 1'[39m,
+    status: [32m'CASE_IN_PROGRESS'[39m,
+    assignee_id: [32m'user1'[39m
+  },
+  {
+    identifier: [32m'2'[39m,
+    name: [32m'Case 2'[39m,
+    status: [32m'CASE_ON_HOLD'[39m,
+    assignee_id: [32m'user2'[39m
+  }
+]
+users [
+  { identifier: [32m'user1'[39m, name: [32m'User 1'[39m, active: [33mtrue[39m },
+  { identifier: [32m'user2'[39m, name: [32m'User 2'[39m, active: [33mtrue[39m }
+]
+
+ [32m✓[39m src/views/CaseListView/CaseListView.test.tsx [2m ([22m[2m6 tests[22m[2m)[22m[90m 300[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m6 passed[39m[22m[90m (6)[39m
+[2m   Start at [22m 12:41:39
+[2m   Duration [22m 3.33s[2m (transform 240ms, setup 435ms, collect 338ms, tests 300ms, environment 791ms, prepare 523ms)[22m
+

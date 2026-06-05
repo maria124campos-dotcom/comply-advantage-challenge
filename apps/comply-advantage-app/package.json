@@ -12,7 +12,8 @@
     "lint:fix": "eslint ./src --ext .ts,.tsx --fix"
   },
   "dependencies": {
-    "shared": "workspace:*",
-    "cases": "workspace:*"
+    "@emotion/cache": "^11.14.0",
+    "cases": "workspace:*",
+    "shared": "workspace:*"
   }
 }

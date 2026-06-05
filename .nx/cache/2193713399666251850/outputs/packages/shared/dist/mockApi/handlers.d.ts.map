@@ -1,0 +1,1 @@
+{"version":3,"file":"handlers.d.ts","sourceRoot":"","sources":["../../src/mockApi/handlers.ts"],"names":[],"mappings":"AAAA,OAAO,EAAQ,YAAY,EAAE,aAAa,EAAE,eAAe,EAAE,MAAM,KAAK,CAAC;AAOzE,eAAO,MAAM,YAAY,GAAI,cAE1B;IACD,OAAO,EAAE,aAAa,CAAC,eAAe,CAAC,CAAC;CACzC,6CAoCA,CAAC;AAEF,eAAO,MAAM,WAAW,6BAUvB,CAAC"}

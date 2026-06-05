@@ -1,0 +1,504 @@
+{
+  "version": "6.0",
+  "nxVersion": "17.3.2",
+  "deps": {
+    "@faker-js/faker": "^8.3.1",
+    "@tanstack/react-query": "^5.17.9",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.21.1",
+    "theme-ui": "^0.16.1",
+    "@testing-library/jest-dom": "^6.2.0",
+    "@testing-library/react": "^14.1.2",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@typescript-eslint/eslint-plugin": "^6.14.0",
+    "@typescript-eslint/parser": "^6.14.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "eslint": "^8.55.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-prettier": "^5.1.3",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "jsdom": "^23.2.0",
+    "msw": "^2.0.13",
+    "nx": "^17.2.8",
+    "prettier": "^3.2.2",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.8",
+    "vitest": "^1.1.3"
+  },
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "wireframe.png",
+        "hash": "10989268243955907769"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "18034278975337702189"
+      },
+      {
+        "file": "nx.json",
+        "hash": "3614860990886747525"
+      },
+      {
+        "file": "package.json",
+        "hash": "10083005683634075204"
+      },
+      {
+        "file": "INSTRUCTIONS.md",
+        "hash": "8326480622957950003"
+      },
+      {
+        "file": "pnpm-workspace.yaml",
+        "hash": "8851617041280572566"
+      },
+      {
+        "file": "README.md",
+        "hash": "6391840215571227272"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "6051398217834882131"
+      },
+      {
+        "file": "vitest.config.js",
+        "hash": "4376510666910725141"
+      },
+      {
+        "file": "setupTests.ts",
+        "hash": "2671528479635608827"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "11963565526046271523"
+      }
+    ],
+    "projectFileMap": {
+      "shared": [
+        {
+          "file": "packages/shared/.eslintrc.cjs",
+          "hash": "18146631939126171845"
+        },
+        {
+          "file": "packages/shared/package.json",
+          "hash": "7734745097653146090"
+        },
+        {
+          "file": "packages/shared/src/api/example/index.d.ts",
+          "hash": "14117836593144196782"
+        },
+        {
+          "file": "packages/shared/src/api/example/index.d.ts.map",
+          "hash": "9788489367411911244"
+        },
+        {
+          "file": "packages/shared/src/api/example/index.ts",
+          "hash": "7465648956026373392"
+        },
+        {
+          "file": "packages/shared/src/api/example/types.d.ts",
+          "hash": "2420048992427298485"
+        },
+        {
+          "file": "packages/shared/src/api/example/types.d.ts.map",
+          "hash": "11778112412895011508"
+        },
+        {
+          "file": "packages/shared/src/api/example/types.ts",
+          "hash": "8725072559652803523"
+        },
+        {
+          "file": "packages/shared/src/api/example/useExample.d.ts",
+          "hash": "6886547875460923169"
+        },
+        {
+          "file": "packages/shared/src/api/example/useExample.d.ts.map",
+          "hash": "742389261099092315"
+        },
+        {
+          "file": "packages/shared/src/api/example/useExample.ts",
+          "hash": "15865279002936894366"
+        },
+        {
+          "file": "packages/shared/src/api/example/useGetAllCasesQuery.ts",
+          "hash": "14188743963754232214"
+        },
+        {
+          "file": "packages/shared/src/api/example/useGetCasesQuery.ts",
+          "hash": "18018149068709878319"
+        },
+        {
+          "file": "packages/shared/src/api/example/useGetUsersQuery.ts",
+          "hash": "1384396059361491640"
+        },
+        {
+          "file": "packages/shared/src/api/index.ts",
+          "hash": "15342537006296237377"
+        },
+        {
+          "file": "packages/shared/src/index.tsx",
+          "hash": "2455977543502779421"
+        },
+        {
+          "file": "packages/shared/src/mockApi/_createCases.ts",
+          "hash": "8234993553371156604"
+        },
+        {
+          "file": "packages/shared/src/mockApi/cases.ts",
+          "hash": "18324139324253024867"
+        },
+        {
+          "file": "packages/shared/src/mockApi/example.json",
+          "hash": "4314655972957192831"
+        },
+        {
+          "file": "packages/shared/src/mockApi/handlers.test.ts",
+          "hash": "3995096909165101317"
+        },
+        {
+          "file": "packages/shared/src/mockApi/handlers.ts",
+          "hash": "8955303420025197988"
+        },
+        {
+          "file": "packages/shared/src/mockApi/types.ts",
+          "hash": "11222314289616109165"
+        },
+        {
+          "file": "packages/shared/src/mockApi/users.ts",
+          "hash": "7046048925790740993"
+        },
+        {
+          "file": "packages/shared/src/utils/fetchTyped.d.ts",
+          "hash": "7769514110442567567"
+        },
+        {
+          "file": "packages/shared/src/utils/fetchTyped.d.ts.map",
+          "hash": "8969498468046034236"
+        },
+        {
+          "file": "packages/shared/src/utils/fetchTyped.ts",
+          "hash": "8709622906031734465"
+        },
+        {
+          "file": "packages/shared/src/utils/index.ts",
+          "hash": "3262360435348387440"
+        },
+        {
+          "file": "packages/shared/tsconfig.build.json",
+          "hash": "17360133751195333327"
+        },
+        {
+          "file": "packages/shared/tsconfig.json",
+          "hash": "9326136635344026931"
+        },
+        {
+          "file": "packages/shared/dist/api/example/types.d.ts.map",
+          "hash": "8510696323218443214"
+        },
+        {
+          "file": "packages/shared/dist/index.d.ts",
+          "hash": "7064634168070712134"
+        },
+        {
+          "file": "packages/shared/dist/api/example/useExample.d.ts.map",
+          "hash": "15333351711092817149"
+        },
+        {
+          "file": "packages/shared/dist/utils/index.d.ts.map",
+          "hash": "5343499437452487658"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/cases.d.ts",
+          "hash": "12332592195980832824"
+        },
+        {
+          "file": "packages/shared/dist/api/example/useExample.d.ts",
+          "hash": "9637658365146817846"
+        },
+        {
+          "file": "packages/shared/dist/api/example/useGetAllCasesQuery.d.ts.map",
+          "hash": "10913119550109236525"
+        },
+        {
+          "file": "packages/shared/dist/api/index.d.ts.map",
+          "hash": "6527419268664419190"
+        },
+        {
+          "file": "packages/shared/dist/api/index.d.ts",
+          "hash": "12090234957915539560"
+        },
+        {
+          "file": "packages/shared/dist/index.d.ts.map",
+          "hash": "14105673094545353167"
+        },
+        {
+          "file": "packages/shared/dist/utils/index.d.ts",
+          "hash": "43155893317247387"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/_createCases.d.ts.map",
+          "hash": "15539836023077173964"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/handlers.test.d.ts",
+          "hash": "3417107590723104231"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/types.d.ts",
+          "hash": "6911582986900621766"
+        },
+        {
+          "file": "packages/shared/dist/api/example/index.d.ts",
+          "hash": "16266319052764280889"
+        },
+        {
+          "file": "packages/shared/dist/api/example/useGetUsersQuery.d.ts.map",
+          "hash": "13068579769503890586"
+        },
+        {
+          "file": "packages/shared/dist/api/example/useGetCasesQuery.d.ts.map",
+          "hash": "1765683368953747486"
+        },
+        {
+          "file": "packages/shared/dist/api/example/types.d.ts",
+          "hash": "13736478472798319967"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/users.d.ts",
+          "hash": "15263570197307076994"
+        },
+        {
+          "file": "packages/shared/dist/utils/fetchTyped.d.ts",
+          "hash": "4103086868243113573"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/users.d.ts.map",
+          "hash": "16236286725503461023"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/_createCases.d.ts",
+          "hash": "4463841733121692312"
+        },
+        {
+          "file": "packages/shared/dist/api/example/index.d.ts.map",
+          "hash": "3055681074899537894"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/handlers.d.ts.map",
+          "hash": "2110981420599670587"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/types.d.ts.map",
+          "hash": "14848029360601008369"
+        },
+        {
+          "file": "packages/shared/dist/api/example/useGetUsersQuery.d.ts",
+          "hash": "6082340272674792807"
+        },
+        {
+          "file": "packages/shared/dist/api/example/useGetCasesQuery.d.ts",
+          "hash": "6185404314372766757"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/handlers.test.d.ts.map",
+          "hash": "16605526548620106180"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/cases.d.ts.map",
+          "hash": "14717897094378161878"
+        },
+        {
+          "file": "packages/shared/dist/mockApi/handlers.d.ts",
+          "hash": "12377170475727572980"
+        },
+        {
+          "file": "packages/shared/dist/utils/fetchTyped.d.ts.map",
+          "hash": "2191063982236185421"
+        },
+        {
+          "file": "packages/shared/dist/api/example/useGetAllCasesQuery.d.ts",
+          "hash": "14383918743892597395"
+        }
+      ],
+      "cases": [
+        {
+          "file": "packages/cases/.eslintrc.cjs",
+          "hash": "18146631939126171845"
+        },
+        {
+          "file": "packages/cases/package.json",
+          "hash": "6175552046553489549",
+          "deps": [
+            "shared"
+          ]
+        },
+        {
+          "file": "packages/cases/src/index.tsx",
+          "hash": "16142712900609072744"
+        },
+        {
+          "file": "packages/cases/src/utils/StatusConfig.tsx",
+          "hash": "1393099820655520643"
+        },
+        {
+          "file": "packages/cases/src/views/CaseListView/CaseDetailView.tsx",
+          "hash": "14719829848602700029"
+        },
+        {
+          "file": "packages/cases/src/views/CaseListView/CaseListView.test.tsx",
+          "hash": "16699727436342971880"
+        },
+        {
+          "file": "packages/cases/src/views/CaseListView/CaseListView.tsx",
+          "hash": "12844335136473253082"
+        },
+        {
+          "file": "packages/cases/tsconfig.build.json",
+          "hash": "15577764878555921664"
+        },
+        {
+          "file": "packages/cases/tsconfig.json",
+          "hash": "9326136635344026931"
+        },
+        {
+          "file": "packages/cases/dist/views/CaseListView/CaseListView.d.ts.map",
+          "hash": "1901888030181071527"
+        },
+        {
+          "file": "packages/cases/dist/index.d.ts",
+          "hash": "15612277464282412924"
+        },
+        {
+          "file": "packages/cases/dist/views/CaseListView/CaseListView.d.ts",
+          "hash": "10697256363648834185"
+        },
+        {
+          "file": "packages/cases/dist/views/CaseListView/CaseDetailView.d.ts",
+          "hash": "2533234349001013173"
+        },
+        {
+          "file": "packages/cases/dist/index.d.ts.map",
+          "hash": "7793810858405934860"
+        },
+        {
+          "file": "packages/cases/dist/utils/StatusConfig.d.ts.map",
+          "hash": "9743268302601008238"
+        },
+        {
+          "file": "packages/cases/dist/views/CaseListView/CaseDetailView.d.ts.map",
+          "hash": "126818249469447539"
+        },
+        {
+          "file": "packages/cases/dist/utils/StatusConfig.d.ts",
+          "hash": "972545841161849262"
+        }
+      ],
+      "comply-advantage-app": [
+        {
+          "file": "apps/comply-advantage-app/.eslintrc.cjs",
+          "hash": "18146631939126171845"
+        },
+        {
+          "file": "apps/comply-advantage-app/.gitignore",
+          "hash": "13046175384202504187"
+        },
+        {
+          "file": "apps/comply-advantage-app/index.html",
+          "hash": "15053005020706833516"
+        },
+        {
+          "file": "apps/comply-advantage-app/package.json",
+          "hash": "9353855398232800158",
+          "deps": [
+            "cases",
+            "shared"
+          ]
+        },
+        {
+          "file": "apps/comply-advantage-app/public/favicon-32x32.png",
+          "hash": "15097699663367942610"
+        },
+        {
+          "file": "apps/comply-advantage-app/public/mockServiceWorker.js",
+          "hash": "17628683007887496587"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/assets/comply_logo.svg",
+          "hash": "2553720956817519755"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/components/App/App.tsx",
+          "hash": "3420013498543439016"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/components/Nav/Nav.test.tsx",
+          "hash": "6338643713786733839"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/components/Nav/Nav.tsx",
+          "hash": "17966976634970535066"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/main.tsx",
+          "hash": "9576859266778652228"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/mockApi/browser.ts",
+          "hash": "7207645463413333511"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/mockApi/setupMocks.ts",
+          "hash": "9823072667313024711"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/styles-reset.css",
+          "hash": "10158272720835637277"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/theme/AppThemeProvider/index.tsx",
+          "hash": "5275308252251165014"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/theme/theme.ts",
+          "hash": "1059364498572704185"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/theme/variants/alert.ts",
+          "hash": "17246400517960427210"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/theme/variants/button.ts",
+          "hash": "17435486450128769116"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/theme/variants/card.ts",
+          "hash": "856034317592072749"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/theme/variants/index.ts",
+          "hash": "10124783090984932155"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/theme/variants/link.ts",
+          "hash": "10027468121654197704"
+        },
+        {
+          "file": "apps/comply-advantage-app/src/vite-env.d.ts",
+          "hash": "12946363841406869089"
+        },
+        {
+          "file": "apps/comply-advantage-app/tsconfig.json",
+          "hash": "15039681124583787749"
+        },
+        {
+          "file": "apps/comply-advantage-app/vite.config.ts",
+          "hash": "13090069667700328850"
+        }
+      ]
+    }
+  }
+}

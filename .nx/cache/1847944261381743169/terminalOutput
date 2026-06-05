@@ -1,0 +1,1 @@
+[2m$ rm -rf dist && tsc -p tsconfig.build.json[22m

@@ -1,9 +1,9 @@
-import { http, HttpResponse, StrictRequest, DefaultBodyType } from 'msw';
-import example from './example.json';
-import { users } from './users';
-import { cases } from './cases';
+import { http, HttpResponse, StrictRequest, DefaultBodyType } from "msw";
+import example from "./example.json";
+import { users } from "./users";
+import { cases } from "./cases";
 
-import { GetCasesResponse, GetUsersResponse } from './types';
+import { GetCasesResponse, GetUsersResponse } from "./types";
 
 export const casesHandler = ({
   request,
@@ -12,8 +12,8 @@ export const casesHandler = ({
 }) => {
   const url = new URL(request.url);
 
-  const page_size = url.searchParams.get('page_size');
-  const page_number = url.searchParams.get('page_number');
+  const page_size = url.searchParams.get("page_size");
+  const page_number = url.searchParams.get("page_number");
 
   const page = parseInt(page_number as string, 10) || 1;
   const size = parseInt(page_size as string, 10) || 25;
@@ -24,10 +24,10 @@ export const casesHandler = ({
     return HttpResponse.json({
       cases: [],
       total_count: 0,
-      first: '',
-      next: '',
-      prev: '',
-      self: '',
+      first: "",
+      next: "",
+      prev: "",
+      self: "",
     });
   }
 
@@ -40,21 +40,21 @@ export const casesHandler = ({
   return HttpResponse.json({
     cases: casesArray,
     total_count: casesArray.length,
-    first: '/api/cases?page_number=1',
-    next: hasNext ? `/api/cases?page_number=${page + 1}` : '',
-    prev: page > 1 ? `/api/cases?page_number=${page - 1}` : '',
+    first: "/api/cases?page_number=1",
+    next: hasNext ? `/api/cases?page_number=${page + 1}` : "",
+    prev: page > 1 ? `/api/cases?page_number=${page - 1}` : "",
     self: `/api/cases?page_number=${page}`,
   } as GetCasesResponse);
 };
 
 export const apiHandlers = [
-  http.get('/api/example', () => {
+  http.get("/api/example", () => {
     return HttpResponse.json(example);
   }),
 
-  http.get('/api/users', () => {
+  http.get("/api/users", () => {
     return HttpResponse.json(users as GetUsersResponse);
   }),
 
-  http.get('/api/cases', casesHandler),
+  http.get("/api/cases", casesHandler),
 ];

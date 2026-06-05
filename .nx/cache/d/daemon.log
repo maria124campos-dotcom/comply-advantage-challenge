@@ -1,0 +1,83 @@
+[NX Daemon Server] - 2026-06-05T11:40:11.354Z - Started listening on: /private/var/folders/v9/jcykl5s152j8kqqtcqn4z_400000gn/T/5fa93e9074cc91793ad9/d.sock
+[NX Daemon Server] - 2026-06-05T11:40:11.358Z - [WATCHER]: Subscribed to changes within: /Users/mariacampos/comply-advantage-challenge (native)
+[NX Daemon Server] - 2026-06-05T11:40:11.363Z - Established a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-06-05T11:40:11.364Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-06-05T11:40:11.368Z - Closed a connection. Number of open connections: 1
+[NX Daemon Server] - 2026-06-05T11:40:11.370Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2026-06-05T11:40:11.371Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2026-06-05T11:40:11.372Z - [REQUEST]: 
+[NX Daemon Server] - 2026-06-05T11:40:11.372Z - [REQUEST]: 
+[NX Daemon Server] - 2026-06-05T11:40:11.610Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2026-06-05T11:40:11.611Z - Time taken for 'total for creating and serializing project graph' 240.06347000000002ms
+[NX Daemon Server] - 2026-06-05T11:40:11.617Z - Done responding to the client project-graph
+[NX Daemon Server] - 2026-06-05T11:40:11.617Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 241. Response time: 7.
+[NX Daemon Server] - 2026-06-05T11:40:11.655Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX Daemon Server] - 2026-06-05T11:40:11.655Z - Done responding to the client handleHashTasks
+[NX Daemon Server] - 2026-06-05T11:40:11.655Z - Handled HASH_TASKS. Handling time: 5. Response time: 0.
+[NX Daemon Server] - 2026-06-05T11:40:13.602Z - [WATCHER]: _tmp_89882_aa742a6c971138b5714a16fc37df3595 was deleted
+[NX Daemon Server] - 2026-06-05T11:40:13.603Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-06-05T11:40:13.703Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2026-06-05T11:40:13.703Z - [REQUEST]: 
+[NX Daemon Server] - 2026-06-05T11:40:13.703Z - [REQUEST]: _tmp_89882_aa742a6c971138b5714a16fc37df3595
+[NX Daemon Server] - 2026-06-05T11:40:13.719Z - Time taken for 'hash changed files from watcher' 0.11893400000008114ms
+[NX Daemon Server] - 2026-06-05T11:40:14.336Z - [WATCHER]: 0 file(s) created or restored, 0 file(s) modified, 32 file(s) deleted
+[NX Daemon Server] - 2026-06-05T11:40:14.336Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-06-05T11:40:14.537Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2026-06-05T11:40:14.538Z - [REQUEST]: 
+[NX Daemon Server] - 2026-06-05T11:40:14.538Z - [REQUEST]: packages/shared/dist/mockApi/users.d.ts.map,packages/shared/dist/utils/index.d.ts,packages/shared/dist/api/example/useGetCasesQuery.d.ts,packages/shared/dist/mockApi/types.d.ts,packages/shared/dist/api/example/useExample.d.ts,packages/shared/dist/mockApi/cases.d.ts.map,packages/shared/dist/utils/index.d.ts.map,packages/shared/dist/api/example/types.d.ts,packages/shared/dist/mockApi/_createCases.d.ts,packages/shared/dist/utils/fetchTyped.d.ts.map,packages/shared/dist/mockApi/_createCases.d.ts.map,packages/shared/dist/api/example/index.d.ts.map,packages/shared/dist/index.d.ts,packages/shared/dist/mockApi/cases.d.ts,packages/shared/dist/api/example/useGetCasesQuery.d.ts.map,packages/shared/dist/api/example/index.d.ts,packages/shared/dist/mockApi/handlers.d.ts,packages/shared/dist/index.d.ts.map,packages/shared/dist/mockApi/handlers.test.d.ts,packages/shared/dist/mockApi/users.d.ts,packages/shared/dist/api/example/useGetAllCasesQuery.d.ts.map,packages/shared/dist/utils/fetchTyped.d.ts,packages/shared/dist/api/example/useExample.d.ts.map,packages/shared/dist/mockApi/handlers.test.d.ts.map,packages/shared/dist/mockApi/handlers.d.ts.map,packages/shared/dist/api/example/useGetAllCasesQuery.d.ts,packages/shared/dist/api/example/types.d.ts.map,packages/shared/dist/mockApi/types.d.ts.map,packages/shared/dist/api/index.d.ts,packages/shared/dist/api/example/useGetUsersQuery.d.ts.map,packages/shared/dist/api/example/useGetUsersQuery.d.ts,packages/shared/dist/api/index.d.ts.map
+[NX Daemon Server] - 2026-06-05T11:40:14.552Z - Time taken for 'hash changed files from watcher' 0.1451830000000882ms
+[NX Daemon Server] - 2026-06-05T11:40:16.412Z - [WATCHER]: 14 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX Daemon Server] - 2026-06-05T11:40:16.413Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-06-05T11:40:16.472Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:40:16.472Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:40:16.472Z - Handled RECORD_OUTPUTS_HASH. Handling time: 3. Response time: 0.
+[NX Daemon Server] - 2026-06-05T11:40:16.477Z - [WATCHER]: 18 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX Daemon Server] - 2026-06-05T11:40:16.477Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-06-05T11:40:16.547Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2026-06-05T11:40:16.547Z - [REQUEST]: packages/shared/dist/utils/fetchTyped.d.ts,packages/shared/dist/mockApi/users.d.ts,packages/shared/dist/mockApi/types.d.ts.map,packages/shared/dist/utils/index.d.ts,packages/shared/dist/mockApi/types.d.ts,packages/shared/dist/api/example/types.d.ts,packages/shared/dist/mockApi/cases.d.ts.map,packages/shared/dist/api/example/types.d.ts.map,packages/shared/dist/mockApi/cases.d.ts,packages/shared/dist/mockApi/handlers.d.ts.map,packages/shared/dist/mockApi/handlers.d.ts,packages/shared/dist/utils/fetchTyped.d.ts.map,packages/shared/dist/utils/index.d.ts.map,packages/shared/dist/mockApi/users.d.ts.map,packages/shared/dist/api/example/useGetAllCasesQuery.d.ts.map,packages/shared/dist/mockApi/_createCases.d.ts.map,packages/shared/dist/mockApi/_createCases.d.ts,packages/shared/dist/mockApi/handlers.test.d.ts.map,packages/shared/dist/api/index.d.ts,packages/shared/dist/api/example/useGetUsersQuery.d.ts,packages/shared/dist/api/example/useGetCasesQuery.d.ts,packages/shared/dist/mockApi/handlers.test.d.ts,packages/shared/dist/api/example/useExample.d.ts,packages/shared/dist/api/example/index.d.ts.map,packages/shared/dist/api/index.d.ts.map,packages/shared/dist/index.d.ts,packages/shared/dist/index.d.ts.map,packages/shared/dist/api/example/useExample.d.ts.map,packages/shared/dist/api/example/useGetCasesQuery.d.ts.map,packages/shared/dist/api/example/useGetAllCasesQuery.d.ts,packages/shared/dist/api/example/useGetUsersQuery.d.ts.map,packages/shared/dist/api/example/index.d.ts
+[NX Daemon Server] - 2026-06-05T11:40:16.547Z - [REQUEST]: 
+[NX Daemon Server] - 2026-06-05T11:40:16.563Z - [WATCHER]: 32 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX Daemon Server] - 2026-06-05T11:40:16.564Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-06-05T11:40:16.564Z - Time taken for 'hash changed files from watcher' 33.04565099999945ms
+[NX Daemon Server] - 2026-06-05T11:40:16.664Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2026-06-05T11:40:16.664Z - [REQUEST]: packages/shared/dist/api/example/useGetUsersQuery.d.ts.map,packages/shared/dist/mockApi/_createCases.d.ts.map,packages/shared/dist/mockApi/cases.d.ts,packages/shared/dist/mockApi/handlers.test.d.ts.map,packages/shared/dist/mockApi/users.d.ts,packages/shared/dist/api/example/useGetAllCasesQuery.d.ts.map,packages/shared/dist/mockApi/types.d.ts,packages/shared/dist/api/example/useGetUsersQuery.d.ts,packages/shared/dist/utils/fetchTyped.d.ts,packages/shared/dist/mockApi/handlers.d.ts,packages/shared/dist/utils/index.d.ts,packages/shared/dist/api/example/types.d.ts.map,packages/shared/dist/api/example/index.d.ts,packages/shared/dist/utils/fetchTyped.d.ts.map,packages/shared/dist/index.d.ts.map,packages/shared/dist/mockApi/types.d.ts.map,packages/shared/dist/api/example/useExample.d.ts,packages/shared/dist/utils/index.d.ts.map,packages/shared/dist/mockApi/handlers.d.ts.map,packages/shared/dist/api/example/useGetCasesQuery.d.ts.map,packages/shared/dist/mockApi/_createCases.d.ts,packages/shared/dist/api/example/useGetAllCasesQuery.d.ts,packages/shared/dist/api/index.d.ts,packages/shared/dist/api/example/types.d.ts,packages/shared/dist/api/example/useExample.d.ts.map,packages/shared/dist/api/index.d.ts.map,packages/shared/dist/mockApi/users.d.ts.map,packages/shared/dist/mockApi/cases.d.ts.map,packages/shared/dist/mockApi/handlers.test.d.ts,packages/shared/dist/api/example/useGetCasesQuery.d.ts,packages/shared/dist/api/example/index.d.ts.map,packages/shared/dist/index.d.ts
+[NX Daemon Server] - 2026-06-05T11:40:16.664Z - [REQUEST]: 
+[NX Daemon Server] - 2026-06-05T11:40:16.677Z - Time taken for 'hash changed files from watcher' 0.5848350000005667ms
+[NX Daemon Server] - 2026-06-05T11:40:18.099Z - [WATCHER]: 0 file(s) created or restored, 0 file(s) modified, 8 file(s) deleted
+[NX Daemon Server] - 2026-06-05T11:40:18.099Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-06-05T11:40:18.300Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2026-06-05T11:40:18.300Z - [REQUEST]: 
+[NX Daemon Server] - 2026-06-05T11:40:18.300Z - [REQUEST]: packages/cases/dist/index.d.ts,packages/cases/dist/views/CaseListView/CaseListView.d.ts,packages/cases/dist/utils/StatusConfig.d.ts,packages/cases/dist/index.d.ts.map,packages/cases/dist/views/CaseListView/CaseDetailView.d.ts.map,packages/cases/dist/views/CaseListView/CaseListView.d.ts.map,packages/cases/dist/views/CaseListView/CaseDetailView.d.ts,packages/cases/dist/utils/StatusConfig.d.ts.map
+[NX Daemon Server] - 2026-06-05T11:40:18.314Z - Time taken for 'hash changed files from watcher' 0.1271679999999833ms
+[NX Daemon Server] - 2026-06-05T11:40:19.815Z - [WATCHER]: 8 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX Daemon Server] - 2026-06-05T11:40:19.815Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-06-05T11:40:19.818Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:40:19.818Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:40:19.818Z - Handled RECORD_OUTPUTS_HASH. Handling time: 2. Response time: 0.
+[NX Daemon Server] - 2026-06-05T11:40:19.873Z - [WATCHER]: 8 file(s) created or restored, 0 file(s) modified, 0 file(s) deleted
+[NX Daemon Server] - 2026-06-05T11:40:19.874Z - [WATCHER]: Processing file changes in outputs
+[NX Daemon Server] - 2026-06-05T11:40:19.917Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX Daemon Server] - 2026-06-05T11:40:19.917Z - [REQUEST]: packages/cases/dist/utils/StatusConfig.d.ts.map,packages/cases/dist/index.d.ts,packages/cases/dist/views/CaseListView/CaseDetailView.d.ts.map,packages/cases/dist/index.d.ts.map,packages/cases/dist/utils/StatusConfig.d.ts,packages/cases/dist/views/CaseListView/CaseListView.d.ts.map,packages/cases/dist/views/CaseListView/CaseDetailView.d.ts,packages/cases/dist/views/CaseListView/CaseListView.d.ts
+[NX Daemon Server] - 2026-06-05T11:40:19.917Z - [REQUEST]: 
+[NX Daemon Server] - 2026-06-05T11:40:19.929Z - Time taken for 'hash changed files from watcher' 0.40466399999968417ms
+[NX Daemon Server] - 2026-06-05T11:41:37.010Z - Established a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-06-05T11:41:37.013Z - Established a connection. Number of open connections: 3
+[NX Daemon Server] - 2026-06-05T11:41:37.014Z - Closed a connection. Number of open connections: 2
+[NX Daemon Server] - 2026-06-05T11:41:37.018Z - [REQUEST]: Client Request for Project Graph Received
+[NX Daemon Server] - 2026-06-05T11:41:37.019Z - [REQUEST]: Responding to the client. project-graph
+[NX Daemon Server] - 2026-06-05T11:41:37.019Z - Time taken for 'total for creating and serializing project graph' 0.5590369999990799ms
+[NX Daemon Server] - 2026-06-05T11:41:37.021Z - Done responding to the client project-graph
+[NX Daemon Server] - 2026-06-05T11:41:37.022Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 3.
+[NX Daemon Server] - 2026-06-05T11:41:37.060Z - [REQUEST]: Responding to the client. handleHashTasks
+[NX Daemon Server] - 2026-06-05T11:41:37.060Z - Done responding to the client handleHashTasks
+[NX Daemon Server] - 2026-06-05T11:41:37.061Z - Handled HASH_TASKS. Handling time: 9. Response time: 1.
+[NX Daemon Server] - 2026-06-05T11:41:42.533Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:41:42.533Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:41:42.533Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX Daemon Server] - 2026-06-05T11:41:42.895Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:41:42.895Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:41:42.895Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX Daemon Server] - 2026-06-05T11:41:42.919Z - [REQUEST]: Responding to the client. recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:41:42.919Z - Done responding to the client recordOutputsHash
+[NX Daemon Server] - 2026-06-05T11:41:42.919Z - Handled RECORD_OUTPUTS_HASH. Handling time: 0. Response time: 0.
+[NX Daemon Server] - 2026-06-05T11:41:42.931Z - Closed a connection. Number of open connections: 1

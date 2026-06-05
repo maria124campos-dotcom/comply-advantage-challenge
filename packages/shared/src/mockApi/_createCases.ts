@@ -2,16 +2,16 @@
   For initial generation of cases mock data
 */
 
-import { faker } from '@faker-js/faker';
+import { faker } from "@faker-js/faker";
 
-import { users } from './users';
+import { users } from "./users";
 
 const statuses = [
-  'CASE_NOT_STARTED',
-  'CASE_IN_PROGRESS',
-  'CASE_ON_HOLD',
-  'CASE_RESOLVED_RISK_DETECTED',
-  'CASE_RESOLVED_NO_RISK_DETECTED',
+  "CASE_NOT_STARTED",
+  "CASE_IN_PROGRESS",
+  "CASE_ON_HOLD",
+  "CASE_RESOLVED_RISK_DETECTED",
+  "CASE_RESOLVED_NO_RISK_DETECTED",
 ];
 
 const randomStatus = () =>
