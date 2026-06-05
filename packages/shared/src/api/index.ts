@@ -1,1 +1,1 @@
-export * as ExampleApi from './example';
+export * as ExampleApi from "./example";

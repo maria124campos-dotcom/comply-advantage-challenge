@@ -1,36 +1,36 @@
-import { render, screen } from '@testing-library/react';
-import { Nav } from './Nav';
+import { render, screen } from "@testing-library/react";
+import { Nav } from "./Nav";
 
-import { RouterProvider, createMemoryRouter } from 'react-router-dom';
+import { RouterProvider, createMemoryRouter } from "react-router-dom";
 
 const routes = [
   {
-    path: '*',
+    path: "*",
     element: <Nav />,
   },
 ];
 
 const router = createMemoryRouter(routes, {
-  initialEntries: ['/'],
+  initialEntries: ["/"],
   initialIndex: 1,
 });
 
-describe('Nav', () => {
-  it('provides link to Home', () => {
+describe("Nav", () => {
+  it("provides link to Home", () => {
     render(<RouterProvider router={router} />);
 
-    expect(screen.getByRole('link', { name: 'Home' })).toHaveAttribute(
-      'href',
-      '/',
+    expect(screen.getByRole("link", { name: "Home" })).toHaveAttribute(
+      "href",
+      "/",
     );
   });
 
-  it('provides link to Cases', () => {
+  it("provides link to Cases", () => {
     render(<RouterProvider router={router} />);
 
-    expect(screen.getByRole('link', { name: 'Cases' })).toHaveAttribute(
-      'href',
-      '/cases',
+    expect(screen.getByRole("link", { name: "Cases" })).toHaveAttribute(
+      "href",
+      "/cases",
     );
   });
 });
