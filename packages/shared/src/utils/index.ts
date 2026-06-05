@@ -1,1 +1,1 @@
-export * as fetchTyped from './fetchTyped';
+export * as fetchTyped from "./fetchTyped";

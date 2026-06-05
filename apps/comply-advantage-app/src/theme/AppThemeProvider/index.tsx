@@ -1,7 +1,7 @@
-import React from 'react';
-import { ThemeUIProvider, Theme, ThemeUIStyleObject, merge } from 'theme-ui';
+import React from "react";
+import { ThemeUIProvider, Theme, ThemeUIStyleObject, merge } from "theme-ui";
 
-import theme from '../theme';
+import theme from "../theme";
 
 interface IAppThemeProviderProps {
   themeOverrides?: Theme;

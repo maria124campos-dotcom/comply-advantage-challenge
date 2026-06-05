@@ -1,1 +1,2 @@
-export { CaseListView } from './views/CaseListView/CaseListView';
+export { CaseListView } from "./views/CaseListView/CaseListView";
+export { CaseDetailView } from "./views/CaseListView/CaseDetailView";

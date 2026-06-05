@@ -1,7 +1,7 @@
-const ignoredPathnames = ['/assets', '/favicon.ico', 'svg'];
+const ignoredPathnames = ["/assets", "/favicon.ico", "svg"];
 
 export default async function setupMocks() {
-  const { worker } = await import('./browser');
+  const { worker } = await import("./browser");
 
   await worker.start({
     onUnhandledRequest(req, print) {
